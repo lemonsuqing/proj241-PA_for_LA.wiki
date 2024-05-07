@@ -36,17 +36,17 @@
 
 在`git add`的时候，我明明进行修改了，但`commit`的时候却显示我没有进行文件的修改啥的
 
-<img src="uploads/b70774e50b6c180d1ce78cbbaefe34a4/ae3b01a5267d1ce5670deff5f5b126b.png" width="650">
+![img](img/1.png)
 
 `git status`的时候也是没有发现任何`commit`
 
-<img src="uploads/f5a55a3c1a7358643606b8c781f82e6d/0de3e4f7669fa33dc32cce8e1989e1d.png" width="650">
+<img src="img/2.png" width="650">
 
 ##### 解决方案：
 
 重新去挑一个文件加个空格啥的，然后`git add .`再`commit`就可以了，不过就是`commit`后显示的却只有添加了一次空格的记录。
 
-<img src="uploads/34bf0e746c5d50a89f51c197c3f954f0/8579ffb815cf9b5e0752c08535752ba.png" width="650">
+<img src="img/3.png" width="650">
 
 
 可以确定的就是，我在添加完括号匹配函数后，从git log里查看并没有任何commit提交过，有点不太清楚这个原因是什么，明天再琢磨看看。
@@ -57,19 +57,19 @@
 
 今日进度，完成了表达式求值。效果如下：
 
-<img src="uploads/420821940868cf792754a74547462fb2/527fdb1004632614a17dfdbc7a96117.png" width="270">
+<img src="img/4.png" width="270">
 
 ##### 遇到的问题：
 
 ###### 1、无法正确处理运算符优先级
 
-<img src="uploads/a8eebf0563d994b88e8e9b9ac78c18ad/d6fc7df08f9b932569b11ccbf70d52a.png" width="650">
+<img src="img/5.png" width="650">
 
 **原因**：是我将括号与运算数之间的优先级处理部分的顺序写偏了。**已解决**。
 
 ###### 2、无法识别十六进制
 
-<img src="uploads/ce2babc1910875c3a5de17df2e2d12fd/1230df5f88ac0616973705a71f66ad8.png" width="650">
+<img src="img/6.png" width="650">
 
 **原因**：在进行字符类型匹配时，由于 `TK_NUMBER` 部分写在了 `TK_HEX` 的前面了，导致它会将 `0xa0` 等十六进制识别成 `0` 和 `xa0` 导致出现问题，将两部分的顺序互换就可以解决问题了。**已解决**。
 
@@ -99,7 +99,7 @@
 
 我的表达式求值过程中，对于操作符的优先级还存在一点问题：当操作符都在同一优先级的时候，是从右往左开始计算的，导致结果与预期结果不一致的情况。
 
-<img src="uploads/4607f2fef56303622d2e055040c03a6a/15614932862c080153fbdbb5246c4a2.png" width="650">
+<img src="img/7.png" width="650">
 
 ##### 解决方式：
 
@@ -109,7 +109,7 @@
 
 我的表达式在处理溢出的时候，只有操作符两边的数值都溢出的时候才会提示溢出并返回错误值，但只有一边的时候，并不会显示出现溢出情况。
 
-<img src="uploads/ab8b2b90a46503be8c5e5bf322befd11/39eeda99c79d085ad228b3b08e6f4ce.png" width="650">
+<img src="img/8.png" width="650">
 
 ##### 解决方式：
 
@@ -133,13 +133,13 @@
 
 **现象**：在解析较长的表达式时，如：`(66+87*(77+(48-100))+(43*15/(25)+(92))/55*16-42+((65/85+90*42+21*5)*63)+92/49)`。会发送段溢出，导致无法正常计算。
 
-<img src="uploads/0bfbba138a5ac2f85b5bce09a11c5f0a/3e3787ef2bb5f446560ecd03087f743.png" width="650">
+<img src="img/9.png" width="650">
 
 **问题分析与定位**：通过调试与分析得知，问题的关键在于这个表达式长度太长，因此由于存放表达式解析结果的数组放不下，在访问 `index = sizeof(str)` （第 `sizeof(str)` +1 位）的位置时，便出现了数组访问越界，导致发送段溢出。
 
 **解决方式**：最简单的做法，增加 `str` 的长度。（从原本的32 改 64）
 
-<img src="uploads/f0ad96d804c4d83d44c235719d1e0888/b4450e668d4237ef4c645f6ac88f79d.png" width="400">
+<img src="img/10.png" width="400">
 
 ### 4.29
 
@@ -155,7 +155,7 @@
 
 跑子模块的更新时，在子模块 `src/la32r-Linux` 中，虽然成功获取了远程仓库的内容，但是并没有包含提交 `3d0b9aa76030fc402f164a7e22809d6bee57736d`，因此报错此提交失败。
 
-<img src="uploads/bd064f72cf7569b6b05988b49bd4e649/fb7448bdae3685ae0c91f3669705b5d.png" width="650">
+<img src="img/11.png" width="650">
 
 ###### 解决方式：
 
@@ -181,8 +181,7 @@
 
 在安装 `qemu` 的工具链的时候，由于软件包版本不兼容或其他依赖关系的问题导致我的几个工具一直下载不下来。
 
-<img src="uploads/c83a935d56ecf38abd19467097f639f5/76cbac382ae9013c2c5bc7f7c14454e.png" width="350">
-<img src="uploads/f054077e3dfb895c10daf2c705fcaef0/458db48277422575f458c0d2636570d.png" width="350">
+<img src="img/12.png" width="350">
 
 ###### 尝试解决过程
 
@@ -201,8 +200,7 @@
 
 不确定这个到底是怎么个情况（对脚本和环境变量不了解），不敢尝试。明天克隆一个然后瞎尝试看看。
 
-![e6652416f41ba1a0de5819fb27e45b6](uploads/afb64624aac00c603138a1b447858558/e6652416f41ba1a0de5819fb27e45b6.png)
-<img src="uploads/6e0c9adcada4dadf17882f68268ee3b1/39ec8f69ceca04df7eaad380917908d.png" width="550">
+<img src="img/13.png" width="550">
 
 
 ### 4.30
@@ -233,7 +231,7 @@ qemu安装的问题，还在尝试解决ing...
 
 遇到了这个bug，但是我定位不到在哪🤐有点不知道怎么说自己了。明天重新调整一下
 
-![2f7e6c191f86f66e5d719b32c4ec73c](uploads/613a317f5e25b3e1426b3e8a5be86be1/2f7e6c191f86f66e5d719b32c4ec73c.png)
+![img](img/14.png)
 
 ### 5.2
 
@@ -269,9 +267,9 @@ qemu安装的问题，还在尝试解决ing...
 
 `dummy`跑不通的原因我猜测可能是在`BL`指令部分，仔细一看确实有点小问题，修改完之后，`BL`的部分貌似就比较`ok`了（就是跳转我看起来没啥问题），但是其他的代码就出了点问题，如下图：
 
-![7b0272ba99b25c0219780257396be00](uploads/0a9f452b947e67df4ef6c0bdf052d17c/7b0272ba99b25c0219780257396be00.png)
+![img](img/15.png)
 
-![88f9e324afcc40e1c0fa506b2931c0c](uploads/ea44bff1a63c0ba87d6bbd64a5f39a8f/88f9e324afcc40e1c0fa506b2931c0c.png)
+![img](img/16.png)
 
 两个都是`2RI12`类型的寄存器，可能是立即数处理的有问题？不明，刚刚瞟了一眼，好像没啥问题，算了睡醒再程序整理一下吧。
 
