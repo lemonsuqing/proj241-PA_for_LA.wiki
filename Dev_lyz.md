@@ -314,3 +314,15 @@ qemu安装的问题，还在尝试解决ing...
 - 为确保不与c标准库里的函数冲突，在测试时还将函数进行改名处理。
 
 - 测试思路与过程将通过文档的形式呈现
+
+### 5.8
+
+------
+
+**今日任务**：完成`klib`测试
+
+**今日进度**：
+
+- 已完成`klib`测试
+
+- 完成`klib`文档的撰写（[链接](https://iiglfr2by0.feishu.cn/docx/OezadnxmCofXskxRdRDcQ6kJnGc?from=from_copylink)）
