@@ -326,3 +326,15 @@ qemu安装的问题，还在尝试解决ing...
 - 已完成`klib`测试
 
 - 完成`klib`文档的撰写（[链接](https://iiglfr2by0.feishu.cn/docx/OezadnxmCofXskxRdRDcQ6kJnGc?from=from_copylink)）
+
+### 5.9
+
+------
+
+**今日任务**：进行PA的`Makefile`分析
+
+**今日进度**：
+
+- 已完成`nemu`和`cpu-test`部分的`Makefile`分析
+
+- 跟zf一同处理外设的bug
