@@ -391,3 +391,13 @@ qemu安装的问题，还在尝试解决ing...
 - 处理打开`Device`后进入`nemu`无窗口弹出的问题，认为是缺少了某个库，今日装了`libsdl2-dev`库后，`la32r-QEMU`工具出了点问题，变双核了，重装之后也没解决，上`github`clone师兄的qemu也没办法解决。
 
 - 观看哔哩哔哩视频关于`nemu`部分的分享。
+
+### 5.14
+
+------
+
+**今日进度**：
+
+- 对`PA`的`Makefile`分析文档重新书写，晚上与zf讨论后明天将对部分内容进行调整（[链接(未完全版)](https://iiglfr2by0.feishu.cn/docx/Ddlkd4nSbo7tOTxHrFbc8UbUnYb?from=from_copylink)）
+
+- 对外设撰写部分进行分析与讨论，开启IOE的外设实现思路与难点文档的撰写。
