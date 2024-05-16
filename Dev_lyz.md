@@ -409,3 +409,13 @@ qemu安装的问题，还在尝试解决ing...
 **今日进度**：
 
 - 今天貌似没推什么进度，唯一的进度就是中午开会的时候创建的那些东西。（事情有点小多，踢了个决赛还是没拿到冠军，两连亚军有点小惨了）
+
+### 5.16
+
+------
+
+**今日进度**：
+
+- 与zf讨论后写完了`PA`的`Makefile`[文档](https://iiglfr2by0.feishu.cn/docx/Ddlkd4nSbo7tOTxHrFbc8UbUnYb?from=from_copylink)
+
+- 进行了一次分工讨论，将文档的主要撰写工作分发了下去，并开启`ftrace`的学习与实现，开启了`elf`文件的学习（学习视频：[ysyx第六期的elf文件与链接](https://www.bilibili.com/video/BV1Ly4y1w7hn?p=14&vd_source=dece84c2150f8d8e8c67100914165ae7)，jyyOS的[可执行文件](https://www.bilibili.com/video/BV1n142167XZ?p=19&vd_source=dece84c2150f8d8e8c67100914165ae7)：静态链接和加载 (Funny Little Executable; ELF 文件的静态加载)）
