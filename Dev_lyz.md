@@ -429,3 +429,15 @@ qemu安装的问题，还在尝试解决ing...
 - 学习ELF文件格式（[ELF学习记录文档](https://iiglfr2by0.feishu.cn/docx/F3k1dcwJuo1Eb9xIelyc88Q2nGc?from=from_copylink)）
 
 - 对于`PA`的`Makefile`，已收到修改建议，但今日投入主要在elf部分，因此还未进行修改。
+
+### 5.18
+
+------
+
+**今日进度**：
+
+- 学习ELF文件格式（视频内容待消化整理）（ 文档补充（[ELF学习记录文档](https://iiglfr2by0.feishu.cn/docx/F3k1dcwJuo1Eb9xIelyc88Q2nGc?from=from_copylink)））
+
+- 今日份糊涂：将C和C++或者Java等编程语言搞混了，以为C支持重载的，因此在观看视频时见到以下部分还愣了一会😅😅
+
+![img](img/0518.png)
