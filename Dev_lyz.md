@@ -531,3 +531,12 @@ qemu安装的问题，还在尝试解决ing...
 
   - 写ftrace_write，其实还没有实现，编译以及都ok了，但是没有输出到这个文件（没有找到这个文件），可能是需要去修改一下makefile，我睡醒之后就搞定它。
   
+### 5.26
+
+------
+
+**今日进度**：
+
+- ftrace已实现。
+
+- ftrace实现文档差难点与思考部分。可能是是实现周期有点长了，其实我都感觉捋顺了，知道要做什么，剩下的就考验代码能力了，貌似没有什么难点。可能我需要重新再捋一遍，再来补充这个难点。[文档](https://iiglfr2by0.feishu.cn/docx/Mt6ydy1BXo9Jz3x5sHhckXXonpe?from=from_copylink)
