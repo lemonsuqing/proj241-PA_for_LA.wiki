@@ -556,3 +556,15 @@ qemu安装的问题，还在尝试解决ing...
   - 通过makefile观察启动过程做了什么。
 
   - 从main函数出发逐层下扒函数调用关系进行分析。
+
+  ### 5.28
+
+------
+
+**今日进度**：
+
+- 完成NEMU启动过程的分析文档（[文档](https://iiglfr2by0.feishu.cn/docx/ZkxKdvjFFoJyh3xFQkfcXN8FnZc?from=from_copylink)）
+
+- 撰写初赛阶段性个人总结报告。
+
+- 处理ftrace输出null的问题（已解决）。但仍存在一点调用相关的问题尚未解决，会加快进度的。
