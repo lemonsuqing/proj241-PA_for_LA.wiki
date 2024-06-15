@@ -681,3 +681,17 @@ qemu安装的问题，还在尝试解决ing...
 - ftrace没修好，写了vga的，绘图那块还没写（能写但是是因为看过LA的，现在想先捋完再写）
 
 - 把外设的两个问题答了一下（[文档](https://iiglfr2by0.feishu.cn/docx/Scr8dIsKOoyEg0x7TVCcX4awnxd?from=from_copylink)）
+
+### 6.14
+
+**今日进度**：
+
+- ssh连接出了点问题，还在修复中...
+
+- 由于临近期末，需完成一学期拖欠的作业，因此没推进度
+
+### 6.13
+
+**今日进度**：
+
+- ssh连接修好了（[文档](https://iiglfr2by0.feishu.cn/docx/DFtod2r90oW46Wx0o76cJ7LAnre?from=from_copylink)）
