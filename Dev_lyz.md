@@ -690,8 +690,14 @@ qemu安装的问题，还在尝试解决ing...
 
 - 由于临近期末，需完成一学期拖欠的作业，因此没推进度
 
-### 6.13
+### 6.15
 
 **今日进度**：
 
 - ssh连接修好了（[文档](https://iiglfr2by0.feishu.cn/docx/DFtod2r90oW46Wx0o76cJ7LAnre?from=from_copylink)）
+
+### 6.16
+
+**今日进度**：
+
+- 攒一学期的作业：已老实，求放过，，
