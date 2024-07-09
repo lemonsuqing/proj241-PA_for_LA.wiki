@@ -716,3 +716,22 @@ qemu安装的问题，还在尝试解决ing...
 
 - 明天实现完保存&恢复上下文
 
+### 7.8
+
+**今日进度**：
+
+- 实现PA3.1中的事件分发（[文档](https://iiglfr2by0.feishu.cn/docx/GavbdrpzCoI8K1x3zgMc3kZMnvg?from=from_copylink)）
+
+  -  但mret指令需要实现时，自己绕了进去，它是跟特权转换有关的，然后PA文档里写了nemu里不涉及特权转换，因此在实现这条指令前一直处于懵逼状态，不是说全部都是最高权限了嘛？然后这条指令我就放着一直没去实现，卡了整整半天，因此事件分发其实也不算完全做完。
+
+**明日任务**：
+
+- 实现事件分发及恢复上下文。
+
+### 7.9
+
+**今日进度**：
+
+- 实现PA3.1中的事件分发和恢复上下文（[文档](https://iiglfr2by0.feishu.cn/docx/GavbdrpzCoI8K1x3zgMc3kZMnvg?from=from_copylink)）
+
+- etrace实现中...
