@@ -759,3 +759,11 @@ qemu安装的问题，还在尝试解决ing...
 - 实现strace
 
 - 明日完结PA3.2，多个ELF文件的ftrace貌似有点眉目，明日做完TRM看看。
+
+### 7.12
+
+**今日进度**：
+
+- 完成PA3.2（[文档](https://iiglfr2by0.feishu.cn/docx/UKehdKEK9okbMuxWP2bc5BQmnDe?from=from_copylink)）
+
+- 运行`hello test`时出现了奇怪现象，堆区管理并未实现便可以实现`hello world`的输出，与文档描述的有些许出入。文档的表述是目前的`_sbrk`函数返回值总是-1（源码里确实只有一条`return -1`），因此 在调用printf的时候按道理应该是申请失败。但实际上却是成功运行并输出全部的字符。但不管怎么样这一块还是要做的。但是就是没办法验证代码的实现是否正确了，因为目前run的起来。
