@@ -775,3 +775,17 @@ qemu安装的问题，还在尝试解决ing...
 - PA3.3实现让loader使用文件
 
 - PA3.3实现完整的文件系统
+
+### 7.14
+
+**今日进度**：
+
+- PA3.3把串口抽象成文件
+
+- PA3.3实现gettimeofday
+
+- PA3.3实现NDL的时钟
+
+- PA3.3把按键输入抽象成文件
+
+[文档](https://iiglfr2by0.feishu.cn/docx/N1podZrUpoBqKuxT9NPcz4q1nEe?from=from_copylink)
