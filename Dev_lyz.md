@@ -789,3 +789,9 @@ qemu安装的问题，还在尝试解决ing...
 - PA3.3把按键输入抽象成文件
 
 [文档](https://iiglfr2by0.feishu.cn/docx/N1podZrUpoBqKuxT9NPcz4q1nEe?from=from_copylink)
+
+### 7.15
+
+**今日进度**：
+
+- PA3.3实现dispinfo_read()
