@@ -880,5 +880,5 @@ qemu安装的问题，还在尝试解决ing...
 **今日进度**：
 
 - ppt能运行起来，但是vga是黑的，没有图片，一开始以为是color没设置，调了很久还是没有，就索性直接把RGB全都打印出来了，发现它不是全0，所以没道理是全黑的，所以这个error就先排除了。
-![9ede4090e9bb4512a7d843feedd9584](https://github.com/user-attachments/assets/edd23465-2373-4d70-9fb6-b113bd2c2568)
+
 - 文件问题？脚本转换出来的文件检查过是没问题的，也是可以直接看的，甚至我把每张图片都丢到bmp-test里跑，都可以显示，图片也没啥问题，通过这个也表明了NDL_OpenCanvas、NDL_DrawRect、Load函数没问题，那问题就可能出在SDL_UpdateRect上，但是这个我今天已经改了六七个版本了，还是没得显示，再研究研究。
