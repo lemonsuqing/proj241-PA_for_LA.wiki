@@ -907,3 +907,13 @@ qemu安装的问题，还在尝试解决ing...
 - 实现按键控制幻灯片播放。
 
 - 时间6h
+
+### 7.26
+
+**今日进度**：
+
+- 调出menu菜单页面
+
+![e8d13d39bce7c69552d3ec5e77daeaf](https://github.com/user-attachments/assets/e0c5e2e5-9cc0-4780-a35c-2ddf7690049f)
+
+- 时间：3.5h
