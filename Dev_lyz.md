@@ -917,3 +917,21 @@ qemu安装的问题，还在尝试解决ing...
 ![e8d13d39bce7c69552d3ec5e77daeaf](https://github.com/user-attachments/assets/e0c5e2e5-9cc0-4780-a35c-2ddf7690049f)
 
 - 时间：3.5h
+
+### 7.27
+
+**今日进度**：
+
+- 实现echo指令
+
+ - 期间出了一个error，是关于链接问题的。
+
+ - 根据error提示，将所有的文件都加入了assert.h，再次编译但并无效果，考虑到环境变量的问题，将~/.bashrc修改后更新，还是没办法解决，gpt+上网查阅了一番也是没办法处理，最终选择将assert注释掉再编译还是没办法，只能改回来了继续寻求解决方法，改了一下午，最终重启了一遍虚拟机又好了（也不知道是不是因为某些包之类的更新后需要重启，反正现在ok了就行）
+
+![ab7e458d44e8aef2cd4f29ddecc6946](https://github.com/user-attachments/assets/4a8d748d-c4fc-41cf-b4af-734834fb18bb)
+
+ - error处理了一下午，这个nterm调了一晚上最终也是成功出来了（期间发现按键的部分只能识别到单个字符的，以为是我当初按键的实现还有问题，最后发现是我在SDL_PollEvent把判定条件写死了单个字符的那串字符串刚好就是5，空格回车之类的就超了导致没办法被term识别到）
+
+![cecb918695a0d6eeb44ffa1c9385fa5](https://github.com/user-attachments/assets/ebf878fd-8c9b-4e63-8e68-fc520f8a4a2c)
+
+- 时间：下午4h+晚上5h
