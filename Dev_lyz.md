@@ -935,3 +935,19 @@ qemu安装的问题，还在尝试解决ing...
 ![cecb918695a0d6eeb44ffa1c9385fa5](https://github.com/user-attachments/assets/ebf878fd-8c9b-4e63-8e68-fc520f8a4a2c)
 
 - 时间：下午4h+晚上5h
+
+### 7.28
+
+**今日进度**：
+
+- 跑通bird
+
+- 跑通仙剑
+
+ - 跑仙剑时颜色显示有些许问题，仙剑是用8位来表示像素的，但我们实现的是32位的，因此如果这部分没处理好就会变成“蓝焰奇侠传”：
+
+![61a4c4846218c611075934de57064d2](https://github.com/user-attachments/assets/3488d249-5564-4f85-a2c6-c6cd33c27962)
+
+ - 颜色显示正常了，但按键没反应，调了半天也算是成功调出来了。
+
+![8a12ff5f872b14f1738d71f15bf4feb](https://github.com/user-attachments/assets/19875cbf-60d5-421a-83ce-4c3ab3a483f4)
