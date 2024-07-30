@@ -971,3 +971,5 @@ qemu安装的问题，还在尝试解决ing...
 - 调试声卡，但仍未解决，为撰写阶段性总结因此暂时先放一下
 
 - [阶段性总结](https://iiglfr2by0.feishu.cn/docx/UwgZdzReYoAE2yxEzLuc9puwnQg?from=from_copylink)
+
+- 时间：下午2h+晚上6h
