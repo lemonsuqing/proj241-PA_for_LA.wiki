@@ -973,3 +973,13 @@ qemu安装的问题，还在尝试解决ing...
 - [阶段性总结](https://iiglfr2by0.feishu.cn/docx/UwgZdzReYoAE2yxEzLuc9puwnQg?from=from_copylink)
 
 - 时间：下午2h+晚上6h
+
+### 7.31
+
+**今日进度**：
+
+- 完善[阶段性总结](https://iiglfr2by0.feishu.cn/docx/UwgZdzReYoAE2yxEzLuc9puwnQg?from=from_copylink)
+
+- 撰写[VGA窗口无法显示及mario运行时的段错误分析报告](https://iiglfr2by0.feishu.cn/docx/PMTvdiu7FoncF5xka0RcIQ71nUb?from=from_copylink)
+
+- 协助团队完成项目的修改
