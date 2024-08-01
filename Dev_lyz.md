@@ -983,3 +983,11 @@ qemu安装的问题，还在尝试解决ing...
 - 撰写[VGA窗口无法显示及mario运行时的段错误分析报告](https://iiglfr2by0.feishu.cn/docx/PMTvdiu7FoncF5xka0RcIQ71nUb?from=from_copylink)
 
 - 协助团队完成项目的修改
+
+## 八月
+
+### 8.1
+
+**今日进度**：
+
+- 调试声卡
