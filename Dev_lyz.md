@@ -1023,3 +1023,13 @@ qemu安装的问题，还在尝试解决ing...
 - 撰写device声卡实现笔记
 
 - 时间：6h
+
+### 8.6
+
+**今日进度**：
+
+- 继续进行仙剑声卡的实现
+
+- 完善device声卡实现笔记（[声卡实现](https://iiglfr2by0.feishu.cn/docx/NUn3dsfd0odth3xRm5AcqLP7nKg?from=from_copylink)）
+
+- 时间：6h
