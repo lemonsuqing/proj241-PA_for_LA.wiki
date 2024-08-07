@@ -1033,3 +1033,14 @@ qemu安装的问题，还在尝试解决ing...
 - 完善device声卡实现笔记（[声卡实现](https://iiglfr2by0.feishu.cn/docx/NUn3dsfd0odth3xRm5AcqLP7nKg?from=from_copylink)）
 
 - 时间：6h
+
+### 8.7
+
+**今日进度**：
+
+- 继续进行仙剑声卡的实现，能run但就是没声音，音频也初始化完成了，明天再调调
+
+![de61e7bb3bcf342786ac1dfd9360f9f](https://github.com/user-attachments/assets/d4f00a82-2ccb-4caa-b109-48f254cd8445)
+
+
+- 时间：6h
