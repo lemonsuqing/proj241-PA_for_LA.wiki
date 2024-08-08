@@ -1044,3 +1044,13 @@ qemu安装的问题，还在尝试解决ing...
 
 
 - 时间：6h
+
+### 8.8
+
+**今日进度**：
+
+- 仙剑声卡已实现（就是有点卡，明天排查一下是什么原因）
+
+![eb5e4bc5ac3c1f4a099e8726b5f7768](https://github.com/user-attachments/assets/2df91854-ac43-4cde-b9f2-b248adf00a37)
+
+- 时间：6h
