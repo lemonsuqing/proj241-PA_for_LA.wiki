@@ -1054,3 +1054,11 @@ qemu安装的问题，还在尝试解决ing...
 ![eb5e4bc5ac3c1f4a099e8726b5f7768](https://github.com/user-attachments/assets/2df91854-ac43-4cde-b9f2-b248adf00a37)
 
 - 时间：6h
+
+### 8.9
+
+**今日进度**：
+
+- 整理声卡抽象成文件的文档
+
+- 时间：6h
